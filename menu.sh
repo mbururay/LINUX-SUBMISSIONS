@@ -1,29 +1,35 @@
 #!/bin/bash
 
-echo "1) Show current date"
-echo "2) Show current directory"
-echo "3) Show logged-in users"
-echo "4) Exit"
+while true; do
+    echo ""
+    echo " LINUX Research Lab Menu "
+    echo "1) Show current date"
+    echo "2) Show current directory"
+    echo "3) Show logged-in users"
+    echo "4) Exit"
+    
+    read -p "Enter your choice [1-4]: " choice
 
-read -p "Enter your choice [1-4]: " choice
-
-case $choice in
-    1)
-        date
-        ;;
-    2)
-        pwd
-        ;;
-    3)
-        who
-        ;;
-    4)
-        echo "Exiting menu..."
-        exit 0
-        ;;
-    *)
-        echo "Invalid choice. Please enter a number between 1 and 4."
-        ;;
-esac
-
+    case $choice in
+        1)
+            echo "Current date and time:"
+            date
+            ;;
+        2)
+            echo "Current directory:"
+            pwd
+            ;;
+        3)
+            echo "Logged-in users:"
+            who
+            ;;
+        4)
+            echo "Exiting menu..."
+            break
+            ;;
+        *)
+            echo "Invalid choice. Please enter a number between 1 and 4."
+            ;;
+    esac
+done
 

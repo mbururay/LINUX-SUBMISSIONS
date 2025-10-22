@@ -2,7 +2,7 @@
 
 input=""
 
-until [ "$input" = "YES" ]
+until [ "$input" = "YES" ] || [ "$input" = "Yes" ] || [ "$input" = "yes" ]
 do
     read -p "Please type YES to confirm: " input
 done
